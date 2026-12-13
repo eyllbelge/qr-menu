@@ -1,0 +1,298 @@
+[
+    {
+        "id": "a1b2c3d4e5f60001",
+        "ad": "Közde enginar",
+        "kategori": "Başlangıç",
+        "fiyat": 420,
+        "aciklama": "Dereotu, limon, sızma zeytinyağı",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60002",
+        "ad": "Deniz börülcesi",
+        "kategori": "Başlangıç",
+        "fiyat": 360,
+        "aciklama": "Sarımsaklı yoğurt, kızarmış ekmek",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60003",
+        "ad": "Ahtapot carpaccio",
+        "kategori": "Başlangıç",
+        "fiyat": 650,
+        "aciklama": "Kapari, portakal kabuğu, kekik",
+        "satista": false
+    },
+    {
+        "id": "1b552d621aa01a46",
+        "ad": "Girit ezmesi",
+        "kategori": "Başlangıç",
+        "fiyat": 340,
+        "aciklama": "Beyaz peynir, ceviz, fesleğen, köz ekmek",
+        "satista": true
+    },
+    {
+        "id": "04fa07861d9312e7",
+        "ad": "Zeytinyağlı yaprak sarma",
+        "kategori": "Başlangıç",
+        "fiyat": 380,
+        "aciklama": "Kuş üzümü, dolmalık fıstık, limon",
+        "satista": true
+    },
+    {
+        "id": "6c7d2a4a951c6935",
+        "ad": "Kalamar tava",
+        "kategori": "Başlangıç",
+        "fiyat": 520,
+        "aciklama": "Tarator sos, roka",
+        "satista": true
+    },
+    {
+        "id": "62194d97dcaf8e9a",
+        "ad": "Fava",
+        "kategori": "Başlangıç",
+        "fiyat": 320,
+        "aciklama": "Kırmızı soğan, dereotu, sızma zeytinyağı",
+        "satista": true
+    },
+    {
+        "id": "adc8409f1ea693b1",
+        "ad": "Izgara hellim",
+        "kategori": "Başlangıç",
+        "fiyat": 440,
+        "aciklama": "Karpuz, nane, nar ekşisi",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60004",
+        "ad": "Odun ateşinde levrek",
+        "kategori": "Ana yemek",
+        "fiyat": 980,
+        "aciklama": "Közlenmiş rezene, otlu tereyağı",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60005",
+        "ad": "Kuzu incik",
+        "kategori": "Ana yemek",
+        "fiyat": 1250,
+        "aciklama": "Yavaş pişmiş, bulgur pilavı",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60006",
+        "ad": "Ege otlu risotto",
+        "kategori": "Ana yemek",
+        "fiyat": 720,
+        "aciklama": "Şevketi bostan, radika, eski kaşar",
+        "satista": true
+    },
+    {
+        "id": "30af2644d8223b51",
+        "ad": "Karides güveç",
+        "kategori": "Ana yemek",
+        "fiyat": 890,
+        "aciklama": "Domates, kaşar, kırmızı biber",
+        "satista": true
+    },
+    {
+        "id": "99db0076f3a9bcb2",
+        "ad": "Dana bonfile",
+        "kategori": "Ana yemek",
+        "fiyat": 1450,
+        "aciklama": "Kekikli patates, demi-glace sos",
+        "satista": true
+    },
+    {
+        "id": "afcf6ce87c2b3313",
+        "ad": "Izgara köfte",
+        "kategori": "Ana yemek",
+        "fiyat": 760,
+        "aciklama": "Közlenmiş biber, piyaz",
+        "satista": true
+    },
+    {
+        "id": "1127588362359129",
+        "ad": "Mantarlı tavuk göğsü",
+        "kategori": "Ana yemek",
+        "fiyat": 690,
+        "aciklama": "Krema, kekik, sebzeli pilav",
+        "satista": true
+    },
+    {
+        "id": "f5b82715425d3bec",
+        "ad": "Deniz mahsullü linguine",
+        "kategori": "Ana yemek",
+        "fiyat": 940,
+        "aciklama": "Midye, karides, kalamar, cherry domates",
+        "satista": true
+    },
+    {
+        "id": "0ce91a8880cdc9ff",
+        "ad": "Fırında kabak çiçeği dolması",
+        "kategori": "Ana yemek",
+        "fiyat": 640,
+        "aciklama": "Pirinç, taze otlar, yoğurt",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60007",
+        "ad": "Lor tatlısı",
+        "kategori": "Tatlı",
+        "fiyat": 340,
+        "aciklama": "Kekik balı, ceviz",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60008",
+        "ad": "Zeytinyağlı kek",
+        "kategori": "Tatlı",
+        "fiyat": 360,
+        "aciklama": "Mastikalı dondurma, portakal",
+        "satista": true
+    },
+    {
+        "id": "f45944c067511430",
+        "ad": "Fırın sütlaç",
+        "kategori": "Tatlı",
+        "fiyat": 290,
+        "aciklama": "Tarçın, fındık",
+        "satista": true
+    },
+    {
+        "id": "914eeaf0e873077e",
+        "ad": "Sakızlı muhallebi",
+        "kategori": "Tatlı",
+        "fiyat": 310,
+        "aciklama": "Antep fıstığı, gül yaprağı",
+        "satista": true
+    },
+    {
+        "id": "9168c7c377160b3a",
+        "ad": "Kabak tatlısı",
+        "kategori": "Tatlı",
+        "fiyat": 330,
+        "aciklama": "Tahin, ceviz, kaymak",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60009",
+        "ad": "Ev yapımı limonata",
+        "kategori": "İçecek",
+        "fiyat": 180,
+        "aciklama": "Nane ve fesleğen",
+        "satista": true
+    },
+    {
+        "id": "a1b2c3d4e5f60010",
+        "ad": "Türk kahvesi",
+        "kategori": "İçecek",
+        "fiyat": 150,
+        "aciklama": "Közde, lokum ile",
+        "satista": true
+    },
+    {
+        "id": "97602814c7060171",
+        "ad": "Ayran",
+        "kategori": "İçecek",
+        "fiyat": 110,
+        "aciklama": "Yayık ayranı, köpüklü",
+        "satista": true
+    },
+    {
+        "id": "422f0db2b383787f",
+        "ad": "Taze sıkılmış portakal suyu",
+        "kategori": "İçecek",
+        "fiyat": 200,
+        "aciklama": "Mevsimine göre",
+        "satista": true
+    },
+    {
+        "id": "e8a8746ad7887b1b",
+        "ad": "Soda",
+        "kategori": "İçecek",
+        "fiyat": 90,
+        "aciklama": "Doğal maden suyu",
+        "satista": true
+    },
+    {
+        "id": "2e1bafb03259977b",
+        "ad": "Demleme çay",
+        "kategori": "İçecek",
+        "fiyat": 80,
+        "aciklama": "İnce belli bardakta",
+        "satista": true
+    },
+    {
+        "id": "b244bf540b2b9a6f",
+        "ad": "Su",
+        "kategori": "İçecek",
+        "fiyat": 60,
+        "aciklama": "330 ml cam şişe",
+        "satista": true
+    },
+    {
+        "id": "cf5d4ed90785e923",
+        "ad": "Kekik Special",
+        "kategori": "İçecek",
+        "fiyat": 580,
+        "aciklama": "Ev kokteyli: cin, kekik şurubu, limon, tonik",
+        "satista": true
+    },
+    {
+        "id": "aa73f4bd91032157",
+        "ad": "Ege Spritz",
+        "kategori": "İçecek",
+        "fiyat": 560,
+        "aciklama": "Mandalina likörü, köpüklü şarap, soda, portakal dilimi",
+        "satista": true
+    },
+    {
+        "id": "cf4ee7311debf6cd",
+        "ad": "Zeytin Martini",
+        "kategori": "İçecek",
+        "fiyat": 620,
+        "aciklama": "Votka, kuru vermut, Ege zeytini",
+        "satista": true
+    },
+    {
+        "id": "971029decc1db46d",
+        "ad": "Ev şarabı (kadeh)",
+        "kategori": "İçecek",
+        "fiyat": 420,
+        "aciklama": "Kırmızı, beyaz veya roze; Urla bağlarından",
+        "satista": true
+    },
+    {
+        "id": "3ee453c1f1afdb5a",
+        "ad": "Urla beyaz şarap (şişe)",
+        "kategori": "İçecek",
+        "fiyat": 2400,
+        "aciklama": "Sauvignon blanc ve narince kupajı, 75 cl",
+        "satista": true
+    },
+    {
+        "id": "02b6df269d503c64",
+        "ad": "Urla kırmızı şarap (şişe)",
+        "kategori": "İçecek",
+        "fiyat": 2600,
+        "aciklama": "Boğazkere ve öküzgözü kupajı, 75 cl",
+        "satista": true
+    },
+    {
+        "id": "7d31c500856ce134",
+        "ad": "Rakı (duble)",
+        "kategori": "İçecek",
+        "fiyat": 460,
+        "aciklama": "Buz ve su ile, yanında beyaz peynir ve kavun",
+        "satista": true
+    },
+    {
+        "id": "4be6d21b49fcd090",
+        "ad": "Fıçı bira",
+        "kategori": "İçecek",
+        "fiyat": 320,
+        "aciklama": "50 cl, soğuk servis",
+        "satista": true
+    }
+]

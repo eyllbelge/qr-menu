@@ -1,0 +1,14 @@
+[
+    {
+        "id": "u1",
+        "kullanici_adi": "yonetici",
+        "parola_hash": "$2y$10$sPP.SM6y9OXUnEZicO4Sj.Cvn9YiDz0g3QRnkmVJt9.Oapy9itRtO",
+        "rol": "yonetici"
+    },
+    {
+        "id": "u2",
+        "kullanici_adi": "mutfak",
+        "parola_hash": "$2y$10$DoBzxTR2pN6HvxeOb/Y8rOZY35SSOPLycGQrm53EEjxLxjG8/frg6",
+        "rol": "mutfak"
+    }
+]

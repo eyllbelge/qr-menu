@@ -1,0 +1,160 @@
+/* Personel sayfaları teması (giriş, yönetim, QR kodlar, mutfak).
+   style.css'ten SONRA yüklenir; müşteri sayfasındaki bistro tasarımıyla aynı dili kullanır:
+   Cormorant Garamond başlıklar, DM Sans metin, şarap kırmızısı ve kağıt rengi.
+   Yazı tipleri bistro/ klasöründen yüklenir; internet gerekmez. Mutfak ekranı koyu kalır. */
+
+@font-face { font-family: "DM Sans"; src: url(../bistro/dm-sans.ttf) format("truetype"); font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url(../bistro/cormorant.ttf) format("truetype"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Cormorant Garamond"; src: url(../bistro/cormorant-italic.ttf) format("truetype"); font-style: italic; font-weight: 300 700; font-display: swap; }
+
+:root {
+    --wine: #711d2f;
+    --wine-koyu: #581227;
+    --paper: #fff9ef;
+    --kart-zemin: #fffdf8;
+    --rule: #d8bdab;
+    --rule-acik: #ead8ca;
+    --murekkep: #715144;
+    --serif: "Cormorant Garamond", Georgia, serif;
+    --sans: "DM Sans", system-ui, sans-serif;
+    accent-color: var(--wine);
+}
+
+html {
+    min-height: 100%;
+    background: radial-gradient(ellipse at top left, #f5dabf70, transparent 50%), linear-gradient(135deg, #fffcf5 20%, #fff9ef 62%, #f7e7d9);
+    background-attachment: fixed;
+}
+body { background: transparent; color: var(--wine); font-family: var(--sans); }
+
+/* style.css'teki eski yazı tiplerinin yerine bistro yazı tipleri */
+h1, h2, h3, .serif, tbody th, .halka-logo span, .qr-baslik .serif { font-family: var(--serif); }
+.sutun h2, .hesap-serit h2 { font-family: var(--sans); }
+
+/* Ortak düğmeler: bistrodaki "Menüyü aç" düğmesi gibi */
+.dugme.kiremit, .giris-kart .dugme.kiremit {
+    background: linear-gradient(120deg, #5c1225, #8e2c3d); color: var(--paper);
+    box-shadow: 0 10px 22px #5c122526; border: 0;
+}
+.dugme.cerceve { color: var(--wine); border-color: var(--wine); }
+.dugme.tehlike { color: #9b1c1c; border-color: #c98b8b; }
+
+/* Form alanları */
+label { color: var(--wine); }
+input, select, textarea { background: #fffaf1; border-color: var(--rule); color: var(--wine); }
+.onay input { accent-color: var(--wine); }
+.islemler { flex-wrap: nowrap; }
+input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible { outline-color: var(--wine); }
+
+/* Bildirim: bistrodaki gibi koyu kahve kutucuk */
+.mesaj { border-radius: 10px; font-size: 14px; font-weight: 600; box-shadow: 0 10px 28px #40251e40; }
+.mesaj.basari { background: #40251e; color: #fff; }
+.mesaj.hata { background: #8f1d2c; color: #fff; }
+
+/* Sol menüdeki ve giriş kartındaki Kekik imzası */
+.imza-logo { display: flex; flex-direction: column; align-items: center; gap: 3px; line-height: 1; color: inherit; text-decoration: none; }
+.imza-logo svg { width: 132px; height: auto; fill: currentColor; stroke: none; font-family: var(--serif); font-weight: 600; overflow: visible; }
+.imza-logo small { font: 700 9px var(--serif); letter-spacing: .46em; padding-left: .46em; }
+
+/* ---------- Personel girişi ---------- */
+.giris-sayfa { background: transparent; }
+.giris-sayfa .dekor circle, .giris-sayfa .dekor-2 circle { stroke: var(--wine); stroke-opacity: .2; }
+.giris-sayfa .dekor circle[fill] { fill: var(--wine); fill-opacity: .35; stroke: none; }
+.giris-kart {
+    background: var(--kart-zemin); color: var(--wine); text-align: center;
+    border: 1px solid var(--rule-acik); border-radius: 22px;
+    box-shadow: 0 24px 60px #63231c1a; padding: 40px 36px;
+}
+.giris-kart::before { content: ""; position: absolute; inset: 8px; border: 1px solid #f0d2a5; border-radius: 16px; pointer-events: none; }
+.giris-kart .imza-logo { color: var(--wine); margin-bottom: 4px; }
+.giris-kart .ust-etiket { color: var(--murekkep); font-size: 12px; }
+.giris-kart h1 { font-weight: 600; font-size: 42px; letter-spacing: -.03em; color: var(--wine); }
+.giris-kart label { text-align: left; }
+.giris-kart a { color: var(--wine) !important; }
+.form-hata, .form-bilgi { border-radius: 12px; }
+
+/* ---------- Yönetim ve QR sayfası ---------- */
+.panel-sayfa { background: transparent; color: var(--wine); }
+
+.yan-menu { background: linear-gradient(160deg, var(--wine-koyu), #892a3c 60%, #641425); color: var(--paper); }
+.yan-menu::before { content: ""; position: absolute; inset: 8px; border: 1px solid #f0d2a560; border-radius: 14px; pointer-events: none; }
+.yan-menu .dekor circle { stroke: var(--paper); stroke-opacity: .25; }
+.yan-menu .imza-logo { align-items: flex-start; }
+.yan-menu .imza-logo svg { width: 128px; }
+.yan-menu .imza-logo small { padding-left: 2px; color: #f3dcd2; }
+.yan-menu .panel-kullanici { display: block; margin-top: 10px; font-size: 13px; color: #f3dcd2; }
+.yan-menu nav a, .yan-menu nav button { color: #f8e6dc; border-radius: 12px; }
+.yan-menu nav a:hover { background: #fff9ef14; }
+.yan-menu nav a.aktif { background: var(--paper); color: var(--wine); }
+.yan-menu nav button { border-color: #fff9ef4d; }
+
+.panel-ust h1 { font-weight: 600; font-size: clamp(40px, 5vw, 56px); letter-spacing: -.038em; color: var(--wine); }
+.panel-ust .ozet, .sayac { color: var(--murekkep); }
+
+.beyaz-kart {
+    background: var(--kart-zemin); border: 1px solid var(--rule-acik); border-radius: 18px;
+    box-shadow: 0 10px 30px #63231c0d;
+}
+.beyaz-kart h2 { font-weight: 600; font-size: 30px; letter-spacing: -.02em; color: var(--wine); border-bottom: 1px solid var(--rule); padding-bottom: 12px; }
+
+th, td { border-bottom-color: var(--rule-acik); }
+thead th { color: var(--murekkep); font-size: 11px; letter-spacing: .16em; }
+tbody th { color: var(--wine); font-size: 21px; font-weight: 600; }
+
+.anahtar { color: var(--wine); border-color: var(--rule); }
+.anahtar::before { background: var(--rule-acik); }
+.anahtar[aria-checked="true"] { background: var(--wine); border-color: var(--wine); color: var(--paper); }
+.anahtar[aria-checked="true"]::before { background: var(--paper); }
+
+.qr-karti { background: var(--kart-zemin); border: 1px solid var(--rule-acik); border-radius: 18px; }
+.qr-baslik .serif { font-size: 32px; font-weight: 600; color: var(--wine); }
+.qr-baslik small, .qr-adres { color: var(--murekkep); }
+.qr-kod { border: 2px dashed var(--wine); border-radius: 14px; }
+.qr-not { color: var(--wine); }
+
+/* ---------- Mutfak (koyu): gece bordosu zemin, krem yazı ---------- */
+.mutfak-sayfa { background: #1C1311; color: var(--paper); }
+.mutfak-logo { color: var(--paper); }
+.mutfak-logo h1 { font-weight: 600; }
+.mutfak-logo small, .mutfak-arac .onay { color: #CDB7AE; }
+.halka-logo circle { stroke: #D4A857; }
+.halka-logo span { background: var(--paper); color: var(--wine); }
+.mutfak-arac a, .mutfak-arac button { color: var(--paper); border-color: rgba(246, 238, 223, 0.25); }
+.sayilar span { border-color: currentColor; }
+.sutun { border-radius: 0; border: 1px solid rgba(246, 238, 223, 0.14); background: #261A17 !important; }
+.sutun h2 { border-bottom: 1px solid rgba(246, 238, 223, 0.14); padding-bottom: 10px; }
+.s0 h2, .r0 { color: #E8C57F !important; }
+.s1 h2, .r1 { color: #E7A08A !important; }
+.s2 h2, .r2 { color: #D4A857 !important; }
+.s3 h2, .r3 { color: #B9C27E !important; }
+.sutun-bos, .mutfak-bos { color: #CDB7AE; border-color: rgba(246, 238, 223, 0.2); }
+.siparis {
+    background: var(--paper); color: var(--wine); border: 0; border-radius: 0;
+    box-shadow: inset 0 0 0 6px var(--paper), inset 0 0 0 7px rgba(122, 42, 38, 0.3);
+    padding: 20px;
+}
+.siparis-ust .serif { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: 32px; color: var(--wine); }
+.siparis ul, .siparis small { color: var(--murekkep); }
+.siparis .dugme { background: var(--wine); color: var(--paper); }
+.hesap-serit { background: var(--wine); border: 0; border-radius: 0; box-shadow: inset 0 0 0 6px var(--wine), inset 0 0 0 7px rgba(246, 238, 223, 0.45); }
+.hesap-serit h2 { color: #E9CFC6; }
+.hesap-istegi { background: rgba(246, 238, 223, 0.1); border-color: rgba(246, 238, 223, 0.45); }
+.hesap-istegi .serif { color: var(--paper); font-weight: 600; font-size: 22px; }
+.hesap-istegi small { color: #E9CFC6; }
+.hesap-istegi .dugme { background: var(--paper); color: var(--wine); }
+.hesap-etiket { color: var(--wine); }
+
+/* QR sayfasındaki "Kodları güncelle" düğmesi de şarap kırmızısı olsun */
+.adres-formu .dugme:not(.cerceve) { background: var(--wine); color: var(--paper); }
+
+/* Telefonda tablo kartı sayfayı yana taşırmasın; tablo kendi kutusunda kayar */
+.yonetim-duzen > * { min-width: 0; }
+/* Kategori ve fiyat tek satırda kalsın ("Ana yemek" bölünmesin) */
+tbody td:nth-child(2), tbody td:nth-child(3) { white-space: nowrap; }
+
+/* ---------- Mutfak: sipariş notu, yetki uyarısı, garson çağrıları ---------- */
+.siparis-not { margin: 0; padding: 8px 10px; border-radius: 8px; background: #f7e3c4; color: #5c3a10; font-size: 14px; font-weight: 600; }
+.yetki-uyari { margin: 0; padding: 12px 16px; border-radius: 12px; background: #8f1d2c; color: #fff; font-weight: 600; }
+.cagri-serit { background: #3a2a12; box-shadow: inset 0 0 0 6px #3a2a12, inset 0 0 0 7px rgba(232, 197, 127, 0.5); }
+.cagri-serit h2 { color: #E8C57F; }
+.cagri-serit .hesap-istegi .dugme { background: #E8C57F; color: #1C1311; }

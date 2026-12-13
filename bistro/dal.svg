@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 48" fill="none" stroke="#710e20" stroke-width=".85">
+<defs><g id="leaf"><path d="M0 0Q-12-2-13-12Q-4-11 0 0L-12-11M-4-4l-4-1m1-2v-3"/></g>
+<g id="bud"><circle r="2"/><path d="M0-2C-7-9 6-10 1-2C9-9 11 4 2 0C10 5 0 10 0 2C-4 10-10 0-2 1C-10 2-8-8 0-2Z"/></g></defs>
+<path d="M0 24Q54 27 124 12M27 24Q48 18 59 9M41 24Q64 28 80 39M62 22Q80 16 88 7M84 19Q104 22 116 32M97 17L112 8"/>
+<use href="#leaf" x="40" y="19"/><use href="#leaf" transform="translate(36 24) scale(-1 -1)"/><use href="#leaf" x="70" y="19"/><use href="#leaf" transform="translate(67 22) scale(-1 -1)"/><use href="#leaf" x="99" y="17"/><use href="#leaf" transform="translate(98 22) scale(-1 -1)"/><use href="#leaf" transform="translate(57 29) rotate(108)"/>
+<use href="#bud" x="59" y="9"/><use href="#bud" x="80" y="39"/><use href="#bud" x="88" y="8"/><use href="#bud" x="116" y="33"/><use href="#bud" x="112" y="8"/><use href="#bud" x="126" y="14"/><use href="#bud" x="123" y="24"/>
+</svg>
